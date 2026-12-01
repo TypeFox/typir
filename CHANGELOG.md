@@ -16,7 +16,7 @@ For each minor and major version, there is a corresponding [milestone on GitHub]
 ### Fixed bugs
 
 
-## v0.3.4 (2026-11-18)
+## v0.3.4 (2026-12-01)
 
 ### New features
 
