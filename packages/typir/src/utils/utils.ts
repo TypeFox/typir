@@ -91,7 +91,7 @@ export function isMap(value: unknown): value is Map<any, any> {
  * any methods. If it does, it's one of our services and therefore should not be partialized.
  * Copied from Langium.
  */
-//eslint-disable-next-line @typescript-eslint/ban-types
+// eslint-disable-next-line @typescript-eslint/no-unsafe-function-type
 export type DeepPartial<T> = T[keyof T] extends Function ? T : {
     [P in keyof T]?: DeepPartial<T[P]>;
 };
