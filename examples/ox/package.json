@@ -1,7 +1,7 @@
 {
     "name": "typir-example-ox",
     "displayName": "ox",
-    "version": "0.3.3",
+    "version": "0.3.4",
     "private": true,
     "description": "",
     "author": {
@@ -26,7 +26,7 @@
     "dependencies": {
         "commander": "~12.1.0",
         "langium": "~4.4.0",
-        "typir-langium": "~0.3.3",
+        "typir-langium": "~0.3.4",
         "vscode-languageclient": "~10.1.0",
         "vscode-languageserver": "~10.1.0"
     },

@@ -1,7 +1,7 @@
 {
     "name": "typir-example-expression",
     "displayName": "expression",
-    "version": "0.3.3",
+    "version": "0.3.4",
     "private": true,
     "description": "",
     "author": {
@@ -21,6 +21,6 @@
         "watch": "concurrently -n tsc -c blue \"tsc -b tsconfig.json --watch\""
     },
     "dependencies": {
-        "typir": "~0.3.3"
+        "typir": "~0.3.4"
     }
 }
