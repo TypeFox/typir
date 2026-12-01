@@ -19,6 +19,7 @@ jobs:
   publish:
     name: Typir Publish
     runs-on: ubuntu-latest
+    environment: publish
     timeout-minutes: 20
     steps:
     - name: Checkout
